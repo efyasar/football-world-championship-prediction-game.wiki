@@ -3,11 +3,11 @@
 
 # Deployment Guide
 
-This step-by-step guide lets you deploy the World Cup 2022 Prediction App to your selected Teams Environment. Please follow and complete the pre-requisites step first and then start to deployment of the app.
+This step-by-step guide lets you deploy the World Cup 2022 Prediction App to your selected Teams Environment. 
 
-## Prerequisites
+## [Prerequisites](https://github.com/efyasar/world-cup-prediction-game/wiki/Prerequisites)
 
-Follow the steps below in this section to be ready to continue deployment guide and deployment of the app.
+Please follow and complete the [prerequisites](https://github.com/efyasar/world-cup-prediction-game/wiki/Prerequisites) first and then start to deployment of the app.
 
 - Global Administrator and Teams Service Administrator rights
 - License Requirements
