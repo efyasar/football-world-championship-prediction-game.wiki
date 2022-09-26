@@ -10,10 +10,10 @@ This step-by-step guide lets you deploy the World Cup 2022 Prediction App to you
 Please follow and complete the [prerequisites](https://github.com/efyasar/world-cup-prediction-game/wiki/Prerequisites) first and then start to deployment of the app.
 
 - Global Administrator and Teams Service Administrator rights
-- License Requirements
-- Security Group for End-Users (targeted game users)
-- Enable Custom Apps, Power Apps, Power Platform for Microsoft Teams
-- Create Admin (required) and End-User (optional) teams
+- [License Requirements](https://github.com/efyasar/world-cup-prediction-game/wiki/Prerequisites#license-requirements)
+- [Security Group for End-Users (targeted game users)](https://github.com/efyasar/world-cup-prediction-game/wiki/Prerequisites#security-gorup)
+- [Enable Custom Apps, Power Apps, Power Platform for Microsoft Teams](https://github.com/efyasar/world-cup-prediction-game/wiki/Prerequisites#enable-custom-apps-power-apps-power-platform-for-microsoft-teams)
+- [Create Admin (required) and End-User (optional) teams](https://github.com/efyasar/world-cup-prediction-game/wiki/Prerequisites#create-game-admins-team-required)
 
 
 ## Deployment Steps
