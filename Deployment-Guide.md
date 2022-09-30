@@ -26,3 +26,7 @@ Please fallow the step-by-step guide to deploy World Cup 2022 Prediction Game Ap
 - Enable "Share My Favorite Team"
 - Set Table Permissions
 - Configure and Share the World Cup Prediction Game
+## Installation Video
+You can find installation video at link below. 
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/90Zw6Pd5OqQ/0.jpg)](https://www.youtube.com/watch?v=90Zw6Pd5OqQ)
