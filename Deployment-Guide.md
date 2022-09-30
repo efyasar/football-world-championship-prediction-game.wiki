@@ -3,7 +3,7 @@
 
 # Deployment Guide
 
-You can download the [step-by-step deployment guide](https://aka.ms/worldcup2022predictiongame) that lets you deploy the World Cup 2022 Prediction App to your selected Teams Environment. Also you follow [the installation video](https://github.com/efyasar/world-cup-prediction-game/wiki/Deployment-Guide/_edit#installation-video) for detailed deployment steps. 
+You can download the [step-by-step deployment guide](https://aka.ms/worldcup2022predictiongame) that lets you deploy the World Cup 2022 Prediction App to your selected Teams Environment. Also you follow [the installation video](https://github.com/efyasar/world-cup-prediction-game/wiki/Deployment-Guide#installation-video) for detailed deployment steps. 
 
 ## [Prerequisites](https://github.com/efyasar/world-cup-prediction-game/wiki/Prerequisites)
 
