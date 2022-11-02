@@ -1,1 +1,1 @@
-![Qatart 2022 World Cup App CSU Training](https://user-images.githubusercontent.com/832062/192358509-97805a1c-425b-496f-87e5-c4658b8087f0.jpg)
+![Qatart 2022 World Cup App CSU Training](https://user-images.githubusercontent.com/832062/199598511-114ad4e4-f452-4900-a383-0ca639630fc9.jpg)
