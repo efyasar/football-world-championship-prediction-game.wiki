@@ -3,7 +3,7 @@
 
 # Deployment Guide
 
-You can download the [step-by-step deployment guide](https://aka.ms/fwc22predictiongame) that lets you deploy the Football World Championship 2022 Prediction App to your selected Teams Environment. Also you follow [the installation video](https://github.com/efyasar/football-world-championship-prediction-game/wiki/Deployment-Guide#installation-video) for detailed deployment steps. 
+You can download the [step-by-step deployment guide](https://github.com/efyasar/football-world-championship-prediction-game/blob/main/Deployment/Football%20World%20Championship%202022%20Prediction%20Game%20Deployment%20Guide.pdf) that lets you deploy the Football World Championship 2022 Prediction App to your selected Teams Environment. Also you follow [the installation video](https://github.com/efyasar/football-world-championship-prediction-game/wiki/Deployment-Guide#installation-video) for detailed deployment steps. 
 
 ## [Prerequisites](https://github.com/efyasar/football-world-championship-prediction-game/wiki/Prerequisites)
 
@@ -18,12 +18,13 @@ Please follow and complete the [prerequisites](https://github.com/efyasar/footba
 
 ## Deployment Steps
 
-Please fallow the step-by-step guide to deploy Football World Championship 2022 Prediction Game App. Approximate deployment time ~30 min. Download the " **Football World Championship 2022 Prediction Deployment Guide.pdf**" document from [https://aka.ms/fwc22predictiongame](https://aka.ms/fwc22predictiongame) and follow the steps below, which are detailed in the deployment guide document, in order.
+Please fallow the step-by-step guide to deploy Football World Championship 2022 Prediction Game App. Approximate deployment time ~30 min. Download the [Football World Championship 2022 Prediction Deployment Guide.pdf](https://github.com/efyasar/football-world-championship-prediction-game/blob/main/Deployment/Football%20World%20Championship%202022%20Prediction%20Game%20Deployment%20Guide.pdf) document and follow the steps below, which are detailed in the deployment guide document, in order.
 
 - Provision of a Power Platform Environment
 - Download and Import Solution Package
 - Publish The Game Admin App to the Admin Team
 - Enable "Share My Favorite Team"
+- Add Supported Language
 - Set Table Permissions
 - Configure and Share the Football World Championship 2022 Prediction Game
 ## Installation Video
