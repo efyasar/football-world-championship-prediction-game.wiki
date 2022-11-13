@@ -4,22 +4,22 @@ If you have previously installed the application to your Dataverse for Teams env
 
 **Important** : Unless otherwise stated, you will not experience data loss by updates (re-import). But if you **customized** the apps (design, colors, images, etc. components inside both apps) you will lose your customizations
 
-*New* *Features* *1.0.0.8*
+**New Features 1.0.0.8**
 
 - Miltilingual Support
-- *Reset* *All* *Round* *Results* Feature for the Admin game
+- "Reset All Round Results" Feature for the Admin game
 - Faster background calculation by optimizations
 - Bugfix (sorting issue, calculation stucked issue)
 
 Please apply these steps below to update your solution.
 
 1. Download the [WC2022PredictionGameSolution.zip](https://github.com/efyasar/football-world-championship-prediction-game/blob/main/Deployment/WC2022PredictionGameSolution.zip) package
-2. Open your Dataverse for Teams [Power Apps](https://learn.microsoft.com/en-us/power-apps/teams/how-to/enable-dataverse-sample-app) application
-3. Find the *Admin* *Teams* *environment* that you installed your application previously.
-4. Go to the **Build** tab and click *See* *All*
-5. Click *Import* *Solution* and select the app solution package that you download
+2. Open your Dataverse for Teams [**Power Apps**](https://learn.microsoft.com/en-us/power-apps/teams/how-to/enable-dataverse-sample-app) application
+3. Find the **Admin Teams environment** that you installed your application previously.
+4. Go to the **Build** tab and click **See All**
+5. Click **Import Solution** and select the app solution package that you download
 6. Wait for the solution **successfuly** imported
-7. Open the *FWC* *Prediction* *Game* (the end user App)
-8. Go to **Power** **Automate** tab and remove the **WC2022PredictionGameShareFavorite** cloud flow connection. Then find and re-add the **WC2022PredictionGameShareFavorite** cloud flow connection. **Save** your the application.
-9. Go to **Build** tab and select the *FWC* *Prediction* *Game* (the end user App). Click the **Details** and then **Versions**
-10. **Publish** the **FWC** *Prediction* *Game* (the end user App) last saved version. Updated is **completed**.
+7. Open the **FWC Prediction Game** (the end user App)
+8. Go to **Power Automate** tab and remove the **WC2022PredictionGameShareFavorite** cloud flow connection. Then find and re-add the **WC2022PredictionGameShareFavorite** cloud flow connection. **Save** your the application.
+9. Go to **Build** tab and select the **FWC Prediction Game** (the end user App). Click the **Details** and then **Versions**
+10. **Publish** the **FWC Prediction Game** (the end user App) last saved version. Updated is **completed**.
