@@ -21,5 +21,7 @@ Please apply these steps below to update your solution.
 6. Wait for the solution **successfuly** imported
 7. Open the **FWC Prediction Game** (the end user App)
 8. Go to **Power Automate** tab and remove the **WC2022PredictionGameShareFavorite** cloud flow connection. Then find and re-add the **WC2022PredictionGameShareFavorite** cloud flow connection. **Save** your the application.
+![](https://user-images.githubusercontent.com/832062/201551604-4e30d93c-c005-431f-9ae3-0dc9b0db3dc9.png)
 9. Go to **Build** tab and select the **FWC Prediction Game** (the end user App). Click the **Details** and then **Versions**
+![](https://user-images.githubusercontent.com/832062/201551521-cea0f794-b6e7-463a-9c40-b1ad586ecb17.png)
 10. **Publish** the **FWC Prediction Game** (the end user App) last saved version. Updated is **completed**.
