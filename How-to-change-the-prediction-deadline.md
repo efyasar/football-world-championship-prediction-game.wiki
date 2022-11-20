@@ -5,7 +5,7 @@ By default, the prediction app only allows a new submission or re-submission of 
 # How to edit prediction deadline for the application?
 
 FWC Prediction Game (Client App)
-1. Open Teams and Open the **Power Apps** application. Select **the environment** that you import the prediction game. Go to **Build **tab and then select **See All**. Select **the FWC Prediction Game** app and **Edit**.
+1. Open Teams and Open the **Power Apps** application. Select **the environment** that you import the prediction game. Go to **Build** tab and then select **See All**. Select **the FWC Prediction Game** app and **Edit**.
 
 ![1_1](https://user-images.githubusercontent.com/832062/202896254-aaaef631-47cc-4e9e-a4a6-97cc787c2ca6.png)
 
