@@ -17,6 +17,6 @@ FWC Prediction Game (Client App)
 
 ![3_3](https://user-images.githubusercontent.com/832062/202896353-42f38293-2e8a-4907-bddd-ce5deebe8fad.png)
 
-5. Save the application and go to Build Tab. Select the FWC Prediction Game and publish it. (Details => Versions => publish last version)
+5. **Save** the application and go to **Build **Tab. Select the **FWC Prediction Game** and **publish **it. (**Details** => **Versions** => publish the last version)
 
-
+![4](https://user-images.githubusercontent.com/832062/202897707-db1f114f-8e44-4c03-bf54-89cb6d1ce876.png)
