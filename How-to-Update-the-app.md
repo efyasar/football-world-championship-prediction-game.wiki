@@ -4,7 +4,7 @@ If you have previously installed the application to your Dataverse for Teams env
 
 **Important** : Unless otherwise stated, you will not experience data loss by updates (re-import). But if you **customized** the apps (design, colors, images, etc. components inside both apps) you will lose your customizations
 
-**BugFix 1.0.0.9**
+**BugFix 1.0.0.10**
 
 [Issue 2 Days left to change your prediction: 269](https://github.com/efyasar/football-world-championship-prediction-game/issues/2)
 
