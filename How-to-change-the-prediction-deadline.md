@@ -9,14 +9,14 @@ FWC Prediction Game (Client App)
 
 ![1_1](https://user-images.githubusercontent.com/832062/202896254-aaaef631-47cc-4e9e-a4a6-97cc787c2ca6.png)
 
-3. Select the **App** from the **left menu** and open the **OnStart** event. Then update the date value. 
+3. Select the **App** from the **left menu** and open the **OnStart** event. Then update the date value. Please don't remove or change the "**en-US**" definition.
 
 ![2_2](https://user-images.githubusercontent.com/832062/202896324-86ec489a-6cf0-4510-a7df-548992539897.png)
 
-4. Select the **ResultScreen** and then select **btn_Results_Info** component from the left menu. Select and edit the **Text** property with formula, update the date.  
+4. Select the **ResultScreen** and then select **btn_Results_Info** component from the left menu. Select and edit the **Text** property with formula, update the date. Please don't remove or change the "**en-US**" definition.
 
 ![3_3](https://user-images.githubusercontent.com/832062/202896353-42f38293-2e8a-4907-bddd-ce5deebe8fad.png)
 
-5. **Save** the application and go to **Build **Tab. Select the **FWC Prediction Game** and **publish **it. (**Details** => **Versions** => publish the last version)
+5. **Save** the application and go to **Build** Tab. Select the **FWC Prediction Game** and **publish** it. (**Details** => **Versions** => publish the last version)
 
 ![4](https://user-images.githubusercontent.com/832062/202897707-db1f114f-8e44-4c03-bf54-89cb6d1ce876.png)
