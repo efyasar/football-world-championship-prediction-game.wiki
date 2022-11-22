@@ -3,6 +3,8 @@
 
 # Deployment Guide
 
+You can find deployment files and guides under this [deployment folder.](https://github.com/efyasar/football-world-championship-prediction-game/tree/main/Deployment)
+
 You can download the [step-by-step deployment guide](https://github.com/efyasar/football-world-championship-prediction-game/blob/main/Deployment/Football%20World%20Championship%202022%20Prediction%20Game%20Deployment%20Guide.pdf) that lets you deploy the Football World Championship 2022 Prediction App to your selected Teams Environment. Also you follow [the installation video](https://github.com/efyasar/football-world-championship-prediction-game/wiki/Deployment-Guide#installation-video) for detailed deployment steps. 
 
 ## [Prerequisites](https://github.com/efyasar/football-world-championship-prediction-game/wiki/Prerequisites)
