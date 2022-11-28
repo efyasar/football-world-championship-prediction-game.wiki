@@ -2,7 +2,16 @@ We update the application solution package with an updated version when new feat
 
 If you have previously installed the application to your Dataverse for Teams environment, you can update the components of your application (apps, cloud flows, table, etc. ) by [re-importing the solution package](https://learn.microsoft.com/en-us/power-apps/teams/import-solution-in-teams) to the same environment.
 
+
 **Important** : Unless otherwise stated, you will not experience data loss by updates (re-import). But if you **customized** the apps (design, colors, images, etc. components inside both apps) you will lose your customizations
+
+
+
+**New Feature 1.0.0.11**
+
+The feature of displaying the user's score breakdown according to matches and rounds has been added to the application.
+
+Please review the [screenshot.](https://user-images.githubusercontent.com/832062/204390410-3974edf0-7fb2-4956-b5d6-80085842ec6b.png)
 
 **BugFix 1.0.0.10**
 
